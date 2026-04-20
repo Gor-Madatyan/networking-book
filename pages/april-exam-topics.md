@@ -16,3 +16,4 @@
   logseq.order-list-type:: number
 - DNS
   logseq.order-list-type:: number
+- Also I'll do the [[april-preparations-homework]]
