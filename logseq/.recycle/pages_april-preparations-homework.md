@@ -1,24 +1,72 @@
-## TASK 4 — Explore DNS
-
-```bash
-nslookup google.com
-nslookup wikipedia.org
-dig example.com
-dig example.com MX
-dig example.com AAAA
-```
-
-For 5 different domains, fill this table:
-
-| Domain | Record type | Result |
-|---|---|---|
-| google.com | A |  |
-| wikipedia.org | A |  |
-| github.com | AAAA |  |
-| gmail.com | MX |  |
-| yandex.com | A |  |
-
-Answer:
+## TASK 1 — Map your own network
+- 1. Draw your home or school network on paper. Include:
+	- The **ISP line** coming in
+	- **Modem**
+	- **Router**
+	- **Switch** (if any)
+	- **Wi-Fi Access Point** (often built into the router)
+	- All your **devices** (laptop, phone, TV…)
+- 2. Draw an arrow showing how a request to `google.com` leaves your laptop and reaches the internet.
+- 3. Label which parts are **wired** and which are **wireless**.
+  
+  **Goal:** understand the role of every device in a real network.
+  
+  ---
+- ## TASK 2 — Identify your IP addresses
+  
+  Run each command and write down the result:
+  
+  ```bash
+  hostname
+  ip a                 # or: ifconfig
+  ip route             # shows your default gateway
+  curl ifconfig.me     # shows your PUBLIC IP
+  ```
+  
+  Now answer:
+- What is your **local (private)** IP? Which private range is it in?
+- What is your **public** IP?
+- Why are these two addresses different? (One-sentence answer: **NAT**.)
+- What is your **default gateway** and what role does it play?
+  
+  ---
+- ## TASK 3 — Test connectivity
+  
+  ```bash
+  ping google.com
+  ping 8.8.8.8
+  ping -c 4 1.1.1.1
+  ```
+  
+  Answer:
+- What does `ping` measure?
+- What does the `time=` value mean?
+- What would it mean if `ping google.com` fails but `ping 8.8.8.8` works?
+  
+  **Hint:** this tells you your **DNS** is broken, not your internet.
+  
+  ---
+- ## TASK 4 — Explore DNS
+  
+  ```bash
+  nslookup google.com
+  nslookup wikipedia.org
+  dig example.com
+  dig example.com MX
+  dig example.com AAAA
+  ```
+  
+  For 5 different domains, fill this table:
+  
+  | Domain | Record type | Result |
+  |---|---|---|
+  | google.com | A |  |
+  | wikipedia.org | A |  |
+  | github.com | AAAA |  |
+  | gmail.com | MX |  |
+  | yandex.com | A |  |
+  
+  Answer:
 - What does the **A** record give you?
 - What does the **MX** record give you?
 - What does the **AAAA** record give you?

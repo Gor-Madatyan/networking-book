@@ -1,5 +1,6 @@
 ## TASK 1 — Map your own network
-- 1. Draw your home or school network on paper. Include:
+
+1. Draw your home or school network on paper. Include:
 	- The **ISP line** coming in
 	- **Modem**
 	- **Router**
@@ -8,10 +9,8 @@
 	- All your **devices** (laptop, phone, TV…)
 - 2. Draw an arrow showing how a request to `google.com` leaves your laptop and reaches the internet.
 - 3. Label which parts are **wired** and which are **wireless**.
-  
-  **Goal:** understand the role of every device in a real network.
-  
-  ---
+- **Goal:** understand the role of every device in a real network.
+- ---
 - ## TASK 2 — Identify your IP addresses
   
   Run each command and write down the result:
@@ -77,11 +76,11 @@
   Pick any 5 websites and run:
   
   ```bash
-  curl -I [LINK](https://example.com?t=1776685201372)
-  curl -I [LINK](https://github.com?t=1776685201372)
-  curl -I [LINK](https://thissitedoesnotexist12345.com?t=1776685201372)
-  curl -v [LINK](https://httpbin.org/get?t=1776685201372)
-  curl -X POST -d "name=test" [LINK](https://httpbin.org/post?t=1776685201372)
+  curl -I LINK
+  curl -I LINK
+  curl -I LINK
+  curl -v LINK
+  curl -X POST -d "name=test" LINK
   ```
   
   For each one, write down:
@@ -163,7 +162,7 @@
   ---
 - ## TASK 10 — Explain a scenario in your own words
   
-  Write a short paragraph (5–8 sentences) explaining what happens when you type `[LINK](https://youtube.com`?t=1776685201372) in your browser and press Enter. Your answer must include: **DNS, TCP, HTTPS, server, response**.
+  Write a short paragraph (5–8 sentences) explaining what happens when you type `LINK in your browser and press Enter. Your answer must include: **DNS, TCP, HTTPS, server, response**.
   
   ---
 - ## TASK 11 — MITM and security
